@@ -1,0 +1,21 @@
+{
+    "$schema": "https://swc.rs/schema.json",
+    "module": {
+        "type": "commonjs"
+    },
+    "sourceMaps": true,
+    "jsc": {
+        "externalHelpers": false,
+        "parser": {
+            "syntax": "typescript",
+            "tsx": true,
+            "decorators": true,
+            "dynamicImport": false
+        },
+        "target": "es2022",
+        "baseUrl": "./",
+        "paths": {
+            "@/*": ["./src/*"]
+        }
+    }
+}
